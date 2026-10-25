@@ -24,7 +24,7 @@ export function SavedPrizeCard({ prize }: SavedPrizeCardProps) {
           <span>Получено {formatWonDate(prize.wonAt)}</span>
         </div>
         <p className="prize-card__note">
-          Бонус действует единоразово при записи на любую услугу
+          Бонус действует единоразово при записи на любую услугу (кроме комплексов)
         </p>
         <p className="prize-card__hint prize-card__hint--after-note">
           Сделайте скриншот этого экрана и отправьте мастеру в мессенджер
